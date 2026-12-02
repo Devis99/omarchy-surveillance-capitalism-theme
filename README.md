@@ -31,23 +31,23 @@ All wallpapers are 3840x2160 and original to this theme, drawn in the palette; w
 
 <table>
   <tr>
-    <td><img src="backgrounds/01-surveillance-capitalism.jpg" alt="Title card: Surveillance Capitalism, every move recorded and resold"><br><sub>01 Surveillance Capitalism</sub></td>
-    <td><img src="backgrounds/02-observation-continuous.jpg" alt="Title card: Observation continuous, no end date"><br><sub>02 Observation: Continuous</sub></td>
-    <td><img src="backgrounds/03-data-points.jpg" alt="A man made only of the data collected about him"><br><sub>03 Data Points — a person as the data kept on him</sub></td>
+    <td><img src="backgrounds/01-surveillance-capitalism.webp" alt="Title card: Surveillance Capitalism, every move recorded and resold"><br><sub>01 Surveillance Capitalism</sub></td>
+    <td><img src="backgrounds/02-observation-continuous.webp" alt="Title card: Observation continuous, no end date"><br><sub>02 Observation: Continuous</sub></td>
+    <td><img src="backgrounds/03-data-points.webp" alt="A man made only of the data collected about him"><br><sub>03 Data Points — a person as the data kept on him</sub></td>
   </tr>
   <tr>
-    <td><img src="backgrounds/04-raw-material.jpg" alt="Title card: You are the raw material, your behaviour collected and sold"><br><sub>04 You Are the Raw Material</sub></td>
-    <td><img src="backgrounds/05-extraction.jpg" alt="A man crumbling into data that drifts away"><br><sub>05 Extraction — his data sent to advertisers</sub></td>
-    <td><img src="backgrounds/06-being-predicted.jpg" alt="Title card: You are being predicted, your next move sold in advance"><br><sub>06 You Are Being Predicted</sub></td>
+    <td><img src="backgrounds/04-raw-material.webp" alt="Title card: You are the raw material, your behaviour collected and sold"><br><sub>04 You Are the Raw Material</sub></td>
+    <td><img src="backgrounds/05-extraction.webp" alt="A man crumbling into data that drifts away"><br><sub>05 Extraction — his data sent to advertisers</sub></td>
+    <td><img src="backgrounds/06-being-predicted.webp" alt="Title card: You are being predicted, your next move sold in advance"><br><sub>06 You Are Being Predicted</sub></td>
   </tr>
   <tr>
-    <td><img src="backgrounds/07-next-position.jpg" alt="A woman walking, her predicted steps leading to a sponsored shop"><br><sub>07 Next Position — her arrival sold to a store</sub></td>
-    <td><img src="backgrounds/08-nothing-to-hide.jpg" alt="Title card: Nothing to hide, nothing left to keep"><br><sub>08 Nothing to Hide</sub></td>
-    <td><img src="backgrounds/09-contents-indexed.jpg" alt="A see-through man with his heart rate, phone, card, watch and searches marked"><br><sub>09 Contents Indexed — everything readable from outside</sub></td>
+    <td><img src="backgrounds/07-next-position.webp" alt="A woman walking, her predicted steps leading to a sponsored shop"><br><sub>07 Next Position — her arrival sold to a store</sub></td>
+    <td><img src="backgrounds/08-nothing-to-hide.webp" alt="Title card: Nothing to hide, nothing left to keep"><br><sub>08 Nothing to Hide</sub></td>
+    <td><img src="backgrounds/09-contents-indexed.webp" alt="A see-through man with his heart rate, phone, card, watch and searches marked"><br><sub>09 Contents Indexed — everything readable from outside</sub></td>
   </tr>
   <tr>
-    <td><img src="backgrounds/10-sanctuary-not-found.jpg" alt="Title card: Sanctuary not found, not even home"><br><sub>10 Sanctuary: Not Found</sub></td>
-    <td><img src="backgrounds/11-transparent-walls.jpg" alt="Someone at home in an armchair, every device in the room reporting out"><br><sub>11 Transparent Walls — every device reports out</sub></td>
-    <td><img src="backgrounds/12-status-irrelevant.jpg" alt="Title card: Status irrelevant, for now"><br><sub>12 Status: Irrelevant — for now</sub></td>
+    <td><img src="backgrounds/10-sanctuary-not-found.webp" alt="Title card: Sanctuary not found, not even home"><br><sub>10 Sanctuary: Not Found</sub></td>
+    <td><img src="backgrounds/11-transparent-walls.webp" alt="Someone at home in an armchair, every device in the room reporting out"><br><sub>11 Transparent Walls — every device reports out</sub></td>
+    <td><img src="backgrounds/12-status-irrelevant.webp" alt="Title card: Status irrelevant, for now"><br><sub>12 Status: Irrelevant — for now</sub></td>
   </tr>
 </table>
