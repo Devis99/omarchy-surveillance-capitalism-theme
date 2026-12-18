@@ -15,7 +15,7 @@ omarchy theme install https://github.com/Devis99/omarchy-surveillance-capitalism
 ## What's Included
 
 - Core Omarchy colours, an ice-white window border, and a menu and launcher whose selected row is drawn as the machine's box.
-- App themes for Discord (Vencord), GTK, Zen, Zed, btop, cava and cliamp, plus Yaru-blue icons.
+- App themes for Discord (Vencord), GTK, Zen, Zed, btop, cava and cliamp.
 - A 12-wallpaper set in `backgrounds/`, all drawn for this theme.
 - The palette as a Base24 scheme in `surveillance-capitalism-base24.yaml`.
 
@@ -27,7 +27,7 @@ Every other terminal colour is a shade of those four, so a successful command is
 
 ## Wallpapers
 
-All wallpapers are 3840x2160 and original to this theme, drawn in the palette; walls 07, 09 and 11 are built on AI-generated images, and every box and label is drawn on top. Each title card is followed by its sentence taken literally. How each one was made is in `backgrounds/SOURCES.md`.
+All wallpapers are 3840x2160 and original to this theme, drawn in the palette; walls 07, 09 and 11 are built on AI-generated images, and every box and label is drawn on top. Each title card is followed by its sentence taken literally. How each one was made is in `SOURCES.md`.
 
 <table>
   <tr>

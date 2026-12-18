@@ -84,14 +84,14 @@ taken literally, with one subject in the centre.
 Rules: one subject or one line of text per image, always centred or on the card's
 left third, faces never shown, huge negative space for windows. The subjects are
 different ordinary people: the system watches everyone, not one man. Everything is drawn in the palette at full resolution; nothing is a
-photograph. See `backgrounds/SOURCES.md`.
+photograph. See `SOURCES.md`.
 
 ## Companion files
 
 `gtk.css`, `zen.css`, `zed.json`, `cava_theme` and `vencord.theme.css` carry the same
 roles: ice white for focus and accent, red for errors, yellow for warnings. Cava
-rises from steel blue to ice white and touches red only at its peaks. `icons.theme`
-selects Yaru blue. `btop.theme` follows cava: graphs rise from steel to ice white and turn red only at their peaks. In Zed, code reads mostly in ice and white, with deep-yellow strings and pale blue constants; bright yellow is kept for warnings.
+rises from steel blue to ice white and touches red only at its peaks.
+`btop.theme` follows cava: graphs rise from steel to ice white and turn red only at their peaks. In Zed, code reads mostly in ice and white, with deep-yellow strings and pale blue constants; bright yellow is kept for warnings.
 
 ## Guardrails
 
