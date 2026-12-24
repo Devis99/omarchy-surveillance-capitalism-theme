@@ -1,5 +1,7 @@
 # Surveillance Capitalism Omarchy Theme
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/surveillance-capitalism)
+
 An Omarchy theme about being watched, built from *Person of Interest* and Shoshana Zuboff's *The Age of Surveillance Capitalism*. The desktop is the view from inside the system: a steel-blue night and ice-white type taken from the show's title sequence, an ice-white box around the focused window as the machine's classification frame, and a terminal that speaks only the machine's four words: threat red, admin yellow, government blue and irrelevant white.
 
 ## Preview
